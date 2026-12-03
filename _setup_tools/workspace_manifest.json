@@ -1,0 +1,180 @@
+{
+  "root": "D:\\Text.To.Speech.UV",
+  "cache_dir": "C:\\Users\\Rennex\\.cache",
+  "engines": {
+    "KokoroTTS": {
+      "display_name": "Kokoro Studio Pro",
+      "subtitle": "82M  \\u00b7  parts  \\u00b7  reader  \\u00b7  serious text cleaner",
+      "accent": "#a78bfa",
+      "ctk_script": "kokoro_studio_ctk.py",
+      "classic_script": "kokoro_studio_pro.py",
+      "dependencies": [
+        "kokoro-onnx",
+        "soundfile",
+        "numpy",
+        "pygame",
+        "onnxruntime-directml",
+        "customtkinter>=5.2.2",
+        "pip"
+      ],
+      "import_check": "import kokoro_onnx, soundfile, numpy, pygame, onnxruntime",
+      "repo_url": "",
+      "cli_flags": [],
+      "local_assets": [
+        "kokoro-v1.0.onnx",
+        "voices-v1.0.bin"
+      ]
+    },
+    "PhononTTS": {
+      "display_name": "Phonon Studio Pro",
+      "subtitle": "31M  \u00b7  CPU only  \u00b7  parts  \u00b7  reader  \u00b7  CustomTkinter",
+      "accent": "#2dd4bf",
+      "ctk_script": "phonon_studio_ctk.py",
+      "classic_script": "phonon_studio.py",
+      "dependencies": [
+        "Engine",
+        "must",
+        "be",
+        "loaded",
+        "and",
+        "idle",
+        "to",
+        "benchmark.",
+        "customtkinter>=5.2.2",
+        "pygame",
+        "pip"
+      ],
+      "import_check": "import numpy, soundfile, pygame, safetensors, huggingface_hub, torch, tokenizers, transformers; from transformers import GradiumPhononTTSForConditionalGeneration",
+      "repo_url": "",
+      "cli_flags": [
+        "--download"
+      ],
+      "local_assets": []
+    },
+    "PiperTTS": {
+      "display_name": "Piper Studio Pro",
+      "subtitle": "parts  \\u00b7  reader  \\u00b7  serious text cleaner",
+      "accent": "#22b8d6",
+      "ctk_script": "piper_studio_ctk.py",
+      "classic_script": "piper_studio_pro.py",
+      "dependencies": [
+        "piper-tts",
+        "soundfile",
+        "pygame",
+        "customtkinter>=5.2.2",
+        "pip",
+        "numpy"
+      ],
+      "import_check": "import piper, soundfile, numpy, pygame",
+      "repo_url": "",
+      "cli_flags": [],
+      "local_assets": []
+    },
+    "ParadeeTTS": {
+      "display_name": "Paradee Studio Pro",
+      "subtitle": "8M  \\u00b7  distilled from Kokoro  \\u00b7  CPU-fast",
+      "accent": "#06b6d4",
+      "ctk_script": "paradee_studio_ctk.py",
+      "classic_script": "paradee_studio.py",
+      "dependencies": [
+        "paradee @ git+https://github.com/sahilmahendrakar/paradee",
+        "soundfile",
+        "numpy",
+        "pygame",
+        "customtkinter>=5.2.2"
+      ],
+      "import_check": "from paradee import Paradee, SAMPLE_RATE; import soundfile, numpy, pygame",
+      "repo_url": "https://github.com/sahilmahendrakar/paradee.git",
+      "cli_flags": [],
+      "local_assets": []
+    },
+    "SupertonicTTS": {
+      "display_name": "Supertonic Studio Pro",
+      "subtitle": "Fast CPU TTS  \\u00b7  parts  \\u00b7  reader  \\u00b7  serious text cleaner",
+      "accent": "#22b8d6",
+      "ctk_script": "supertonic_studio_ctk.py",
+      "classic_script": "supertonic_studio_pro.py",
+      "dependencies": [
+        "supertonic",
+        "soundfile",
+        "numpy",
+        "pygame",
+        "customtkinter>=5.2.2",
+        "pip"
+      ],
+      "import_check": "",
+      "repo_url": "",
+      "cli_flags": [],
+      "local_assets": []
+    },
+    "TinyVocaTTS": {
+      "display_name": "Tiny Voca Studio Pro  (CTk)",
+      "subtitle": "",
+      "accent": "#f43f5e",
+      "ctk_script": "tiny_voca_studio_ctk.py",
+      "classic_script": null,
+      "dependencies": [
+        "customtkinter>=5.2.2",
+        "pygame",
+        "pip",
+        "torch",
+        "safetensors"
+      ],
+      "import_check": "import onnxruntime, soundfile, numpy, pygame, huggingface_hub, dizione",
+      "repo_url": "",
+      "cli_flags": [],
+      "local_assets": []
+    },
+    "SopranoTTS": {
+      "display_name": "Soprano Studio Pro",
+      "subtitle": "80M  \\u00b7  speed freak  \\u00b7  English  \\u00b7  32 kHz",
+      "accent": "#fb7185",
+      "ctk_script": null,
+      "classic_script": "soprano_studio.py",
+      "dependencies": [
+        "soprano-tts",
+        "soundfile",
+        "numpy",
+        "pygame"
+      ],
+      "import_check": "%CHECK%",
+      "repo_url": "",
+      "cli_flags": [],
+      "local_assets": []
+    },
+    "PocketTTS": {
+      "display_name": "Pocket Studio Pro",
+      "subtitle": "100M  \\u00b7  Kyutai  \\u00b7  CPU-first  \\u00b7  21 voices",
+      "accent": "#2dd4bf",
+      "ctk_script": null,
+      "classic_script": "pocket_studio.py",
+      "dependencies": [
+        "pocket-tts",
+        "soundfile",
+        "numpy",
+        "pygame"
+      ],
+      "import_check": "%CHECK%",
+      "repo_url": "",
+      "cli_flags": [],
+      "local_assets": []
+    },
+    "KittenTTS": {
+      "display_name": "Kitten Studio Pro",
+      "subtitle": "15M \\u2013 80M  \\u00b7  tiny  \\u00b7  8 built-in voices",
+      "accent": "#f59e0b",
+      "ctk_script": null,
+      "classic_script": "kitten_studio.py",
+      "dependencies": [
+        "https://github.com/KittenML/KittenTTS/releases/download/0.8.1/kittentts-0.8.1-py3-none-any.whl",
+        "soundfile",
+        "numpy",
+        "pygame"
+      ],
+      "import_check": "%CHECK%",
+      "repo_url": "",
+      "cli_flags": [],
+      "local_assets": []
+    }
+  }
+}

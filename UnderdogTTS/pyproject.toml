@@ -1,0 +1,13 @@
+[project]
+name = "underdogtts-studio"
+version = "0.1.0"
+description = "UnderdogTTS Studio environment"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "pygame",
+    "soundfile",
+]
+
+[tool.uv]
+package = false

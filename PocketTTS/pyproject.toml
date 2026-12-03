@@ -1,0 +1,15 @@
+[project]
+name = "pockettts-studio"
+version = "0.1.0"
+description = "PocketTTS Studio environment"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "pocket-tts",
+    "soundfile",
+    "numpy",
+    "pygame",
+    "customtkinter>=5.2.2",
+]
+
+[tool.uv]
+package = false

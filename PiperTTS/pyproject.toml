@@ -1,0 +1,16 @@
+[project]
+name = "pipertts-studio"
+version = "0.1.0"
+description = "PiperTTS Studio environment"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "piper-tts",
+    "soundfile",
+    "pygame",
+    "customtkinter>=5.2.2",
+    "numpy",
+    "piper",
+]
+
+[tool.uv]
+package = false

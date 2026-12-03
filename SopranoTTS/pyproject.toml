@@ -1,0 +1,15 @@
+[project]
+name = "sopranotts-studio"
+version = "0.1.0"
+description = "SopranoTTS Studio environment"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "soprano-tts",
+    "soundfile",
+    "numpy",
+    "pygame",
+    "customtkinter>=5.2.2",
+]
+
+[tool.uv]
+package = false

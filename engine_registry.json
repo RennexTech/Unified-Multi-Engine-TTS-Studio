@@ -1,0 +1,256 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-03T17:16:11",
+  "workspace_root": "D:\\Text.To.Speech.UV",
+  "shared_pythonpath": [
+    "."
+  ],
+  "engine_count": 10,
+  "engines": [
+    {
+      "name": "KittenTTS",
+      "folder": "KittenTTS",
+      "python": "KittenTTS/.venv/Scripts/python.exe",
+      "ready": true,
+      "variants": [
+        {
+          "label": "Classic (TTK)",
+          "variant": "ttk",
+          "script": "KittenTTS/kitten_studio.py",
+          "filename": "kitten_studio.py"
+        }
+      ],
+      "dependencies": [
+        "kittentts @ https://github.com/KittenML/KittenTTS/releases/download/0.8.1/kittentts-0.8.1-py3-none-any.whl",
+        "soundfile",
+        "numpy",
+        "pygame",
+        "customtkinter>=5.2.2"
+      ]
+    },
+    {
+      "name": "KokoroTTS",
+      "folder": "KokoroTTS",
+      "python": "KokoroTTS/.venv/Scripts/python.exe",
+      "ready": true,
+      "variants": [
+        {
+          "label": "Classic (TTK)",
+          "variant": "ttk",
+          "script": "KokoroTTS/kokoro_studio_pro.py",
+          "filename": "kokoro_studio_pro.py"
+        },
+        {
+          "label": "Modern (CTK)",
+          "variant": "ctk",
+          "script": "KokoroTTS/kokoro_studio_ctk.py",
+          "filename": "kokoro_studio_ctk.py"
+        }
+      ],
+      "dependencies": [
+        "kokoro-onnx",
+        "soundfile",
+        "numpy",
+        "pygame",
+        "onnxruntime-directml",
+        "customtkinter>=5.2.2"
+      ]
+    },
+    {
+      "name": "ParadeeTTS",
+      "folder": "ParadeeTTS",
+      "python": "ParadeeTTS/.venv/Scripts/python.exe",
+      "ready": true,
+      "variants": [
+        {
+          "label": "Classic (TTK)",
+          "variant": "ttk",
+          "script": "ParadeeTTS/paradee_studio.py",
+          "filename": "paradee_studio.py"
+        },
+        {
+          "label": "Modern (CTK)",
+          "variant": "ctk",
+          "script": "ParadeeTTS/paradee_studio_ctk.py",
+          "filename": "paradee_studio_ctk.py"
+        }
+      ],
+      "dependencies": [
+        "soundfile",
+        "numpy",
+        "pygame",
+        "customtkinter>=5.2.2"
+      ]
+    },
+    {
+      "name": "PhononTTS",
+      "folder": "PhononTTS",
+      "python": "PhononTTS/.venv/Scripts/python.exe",
+      "ready": true,
+      "variants": [
+        {
+          "label": "Modern (CTK)",
+          "variant": "ctk",
+          "script": "PhononTTS/phonon_studio.py",
+          "filename": "phonon_studio.py"
+        },
+        {
+          "label": "Modern (CTK)",
+          "variant": "ctk",
+          "script": "PhononTTS/phonon_studio_ctk.py",
+          "filename": "phonon_studio_ctk.py"
+        }
+      ],
+      "dependencies": [
+        "numpy",
+        "soundfile",
+        "pygame",
+        "safetensors",
+        "huggingface-hub",
+        "torch",
+        "customtkinter>=5.2.2",
+        "transformers @ https://github.com/huggingface/transformers/archive/refs/heads/main.zip"
+      ]
+    },
+    {
+      "name": "PiperTTS",
+      "folder": "PiperTTS",
+      "python": "PiperTTS/.venv/Scripts/python.exe",
+      "ready": true,
+      "variants": [
+        {
+          "label": "Classic (TTK)",
+          "variant": "ttk",
+          "script": "PiperTTS/piper_studio_pro.py",
+          "filename": "piper_studio_pro.py"
+        },
+        {
+          "label": "Modern (CTK)",
+          "variant": "ctk",
+          "script": "PiperTTS/piper_studio_ctk.py",
+          "filename": "piper_studio_ctk.py"
+        }
+      ],
+      "dependencies": [
+        "piper-tts",
+        "soundfile",
+        "pygame",
+        "customtkinter>=5.2.2",
+        "numpy",
+        "piper"
+      ]
+    },
+    {
+      "name": "PocketTTS",
+      "folder": "PocketTTS",
+      "python": "PocketTTS/.venv/Scripts/python.exe",
+      "ready": true,
+      "variants": [
+        {
+          "label": "Classic (TTK)",
+          "variant": "ttk",
+          "script": "PocketTTS/pocket_studio.py",
+          "filename": "pocket_studio.py"
+        }
+      ],
+      "dependencies": [
+        "pocket-tts",
+        "soundfile",
+        "numpy",
+        "pygame",
+        "customtkinter>=5.2.2"
+      ]
+    },
+    {
+      "name": "SopranoTTS",
+      "folder": "SopranoTTS",
+      "python": "SopranoTTS/.venv/Scripts/python.exe",
+      "ready": true,
+      "variants": [
+        {
+          "label": "Classic (TTK)",
+          "variant": "ttk",
+          "script": "SopranoTTS/soprano_studio.py",
+          "filename": "soprano_studio.py"
+        }
+      ],
+      "dependencies": [
+        "soprano-tts",
+        "soundfile",
+        "numpy",
+        "pygame",
+        "customtkinter>=5.2.2"
+      ]
+    },
+    {
+      "name": "SupertonicTTS",
+      "folder": "SupertonicTTS",
+      "python": "SupertonicTTS/.venv/Scripts/python.exe",
+      "ready": true,
+      "variants": [
+        {
+          "label": "Classic (TTK)",
+          "variant": "ttk",
+          "script": "SupertonicTTS/supertonic_studio_pro.py",
+          "filename": "supertonic_studio_pro.py"
+        },
+        {
+          "label": "Modern (CTK)",
+          "variant": "ctk",
+          "script": "SupertonicTTS/supertonic_studio_ctk.py",
+          "filename": "supertonic_studio_ctk.py"
+        }
+      ],
+      "dependencies": [
+        "supertonic",
+        "soundfile",
+        "numpy",
+        "pygame",
+        "customtkinter>=5.2.2"
+      ]
+    },
+    {
+      "name": "TinyVocaTTS",
+      "folder": "TinyVocaTTS",
+      "python": "TinyVocaTTS/.venv/Scripts/python.exe",
+      "ready": true,
+      "variants": [
+        {
+          "label": "Modern (CTK)",
+          "variant": "ctk",
+          "script": "TinyVocaTTS/tiny_voca_studio_ctk.py",
+          "filename": "tiny_voca_studio_ctk.py"
+        }
+      ],
+      "dependencies": [
+        "onnxruntime",
+        "soundfile",
+        "numpy",
+        "pygame",
+        "huggingface-hub",
+        "torch",
+        "safetensors",
+        "customtkinter>=5.2.2"
+      ]
+    },
+    {
+      "name": "UnderdogTTS",
+      "folder": "UnderdogTTS",
+      "python": "UnderdogTTS/.venv/Scripts/python.exe",
+      "ready": true,
+      "variants": [
+        {
+          "label": "Classic (TTK)",
+          "variant": "ttk",
+          "script": "UnderdogTTS/underdog_studio_pro.py",
+          "filename": "underdog_studio_pro.py"
+        }
+      ],
+      "dependencies": [
+        "numpy",
+        "pygame",
+        "soundfile"
+      ]
+    }
+  ]
+}

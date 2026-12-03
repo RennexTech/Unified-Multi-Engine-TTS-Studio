@@ -1,0 +1,134 @@
+{
+  "updated_at": "2026-12-03 16:31:59",
+  "git_available": true,
+  "ffmpeg": "C:\\Users\\Rennex\\AppData\\Local\\Microsoft\\WinGet\\Links\\ffmpeg.EXE",
+  "cache_dir": "C:\\Users\\Rennex\\.cache",
+  "engines": {
+    "KokoroTTS": {
+      "engine": "KokoroTTS",
+      "display_name": "Kokoro Studio Pro",
+      "ready": true,
+      "uv_synced": true,
+      "pygame_ok": true,
+      "ctk_ok": true,
+      "imports_ok": true,
+      "missing_imports": [],
+      "local_assets": [
+        "kokoro-v1.0.onnx",
+        "voices-v1.0.bin"
+      ],
+      "error": "",
+      "checked_at": "2026-12-03 16:24:10"
+    },
+    "PhononTTS": {
+      "engine": "PhononTTS",
+      "display_name": "Phonon Studio Pro",
+      "ready": false,
+      "uv_synced": false,
+      "pygame_ok": false,
+      "ctk_ok": false,
+      "imports_ok": false,
+      "missing_imports": [],
+      "local_assets": [],
+      "error": "rors)\n           File \"C:\\Users\\Rennex\\AppData\\Local\\uv\\cache\\builds-v0\\.tmpStgjdk\\Lib\\site-packages\\setuptools\\config\\pyprojecttoml.py\", line 72, in apply_configuration\n             config = read_configuration(filepath, True, ignore_option_errors, dist)\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n           File \"C:\\Users\\Rennex\\AppData\\Local\\uv\\cache\\builds-v0\\.tmpStgjdk\\Lib\\site-packages\\setuptools\\config\\pyprojecttoml.py\", line 149, in read_configuration\n             validate(subset, filepath)\n           File \"C:\\Users\\Rennex\\AppData\\Local\\uv\\cache\\builds-v0\\.tmpStgjdk\\Lib\\site-packages\\setuptools\\config\\pyprojecttoml.py\", line 61, in validate\n             raise ValueError(f\"{error}\\n{summary}\") from None\n         ValueError: invalid pyproject.toml config: `project.dependencies[7]`.\n         configuration error: `project.dependencies[7]` must be pep508\n\nhint: Build failures usually indicate a problem with the package or the build environment",
+      "checked_at": "2026-12-03 16:24:54"
+    },
+    "PiperTTS": {
+      "engine": "PiperTTS",
+      "display_name": "Piper Studio Pro",
+      "ready": true,
+      "uv_synced": true,
+      "pygame_ok": true,
+      "ctk_ok": true,
+      "imports_ok": true,
+      "missing_imports": [],
+      "local_assets": [],
+      "error": "",
+      "checked_at": "2026-12-03 16:24:59"
+    },
+    "ParadeeTTS": {
+      "engine": "ParadeeTTS",
+      "display_name": "Paradee Studio Pro",
+      "ready": true,
+      "uv_synced": true,
+      "pygame_ok": true,
+      "ctk_ok": true,
+      "imports_ok": true,
+      "missing_imports": [],
+      "local_assets": [],
+      "error": "",
+      "checked_at": "2026-12-03 16:25:22"
+    },
+    "SupertonicTTS": {
+      "engine": "SupertonicTTS",
+      "display_name": "Supertonic Studio Pro",
+      "ready": true,
+      "uv_synced": true,
+      "pygame_ok": true,
+      "ctk_ok": true,
+      "imports_ok": true,
+      "missing_imports": [],
+      "local_assets": [],
+      "error": "",
+      "checked_at": "2026-12-03 16:26:16"
+    },
+    "TinyVocaTTS": {
+      "engine": "TinyVocaTTS",
+      "display_name": "Tiny Voca Studio Pro  (CTk)",
+      "ready": false,
+      "uv_synced": true,
+      "pygame_ok": false,
+      "ctk_ok": true,
+      "imports_ok": false,
+      "missing_imports": [
+        "import onnxruntime, soundfile, numpy, pygame, huggingface_hub, dizione -> ModuleNotFoundError: No module named 'onnxruntime'"
+      ],
+      "local_assets": [],
+      "error": "import onnxruntime, soundfile, numpy, pygame, huggingface_hub, dizione -> ModuleNotFoundError: No module named 'onnxruntime'",
+      "checked_at": "2026-12-03 16:26:30"
+    },
+    "SopranoTTS": {
+      "engine": "SopranoTTS",
+      "display_name": "Soprano Studio Pro",
+      "ready": false,
+      "uv_synced": true,
+      "pygame_ok": true,
+      "ctk_ok": true,
+      "imports_ok": false,
+      "missing_imports": [
+        "%CHECK% -> SyntaxError: invalid syntax (<string>, line 1)"
+      ],
+      "local_assets": [],
+      "error": "%CHECK% -> SyntaxError: invalid syntax (<string>, line 1)",
+      "checked_at": "2026-12-03 16:28:29"
+    },
+    "PocketTTS": {
+      "engine": "PocketTTS",
+      "display_name": "Pocket Studio Pro",
+      "ready": false,
+      "uv_synced": true,
+      "pygame_ok": true,
+      "ctk_ok": true,
+      "imports_ok": false,
+      "missing_imports": [
+        "%CHECK% -> SyntaxError: invalid syntax (<string>, line 1)"
+      ],
+      "local_assets": [],
+      "error": "%CHECK% -> SyntaxError: invalid syntax (<string>, line 1)",
+      "checked_at": "2026-12-03 16:30:40"
+    },
+    "KittenTTS": {
+      "engine": "KittenTTS",
+      "display_name": "Kitten Studio Pro",
+      "ready": false,
+      "uv_synced": false,
+      "pygame_ok": false,
+      "ctk_ok": true,
+      "imports_ok": false,
+      "missing_imports": [],
+      "local_assets": [],
+      "error": "rors)\n           File \"C:\\Users\\Rennex\\AppData\\Local\\uv\\cache\\builds-v0\\.tmpDr1SFD\\Lib\\site-packages\\setuptools\\config\\pyprojecttoml.py\", line 72, in apply_configuration\n             config = read_configuration(filepath, True, ignore_option_errors, dist)\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n           File \"C:\\Users\\Rennex\\AppData\\Local\\uv\\cache\\builds-v0\\.tmpDr1SFD\\Lib\\site-packages\\setuptools\\config\\pyprojecttoml.py\", line 149, in read_configuration\n             validate(subset, filepath)\n           File \"C:\\Users\\Rennex\\AppData\\Local\\uv\\cache\\builds-v0\\.tmpDr1SFD\\Lib\\site-packages\\setuptools\\config\\pyprojecttoml.py\", line 61, in validate\n             raise ValueError(f\"{error}\\n{summary}\") from None\n         ValueError: invalid pyproject.toml config: `project.dependencies[0]`.\n         configuration error: `project.dependencies[0]` must be pep508\n\nhint: Build failures usually indicate a problem with the package or the build environment",
+      "checked_at": "2026-12-03 16:31:55"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+[project]
+name = "phonontts-studio"
+version = "0.1.0"
+description = "PhononTTS Studio environment"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "numpy",
+    "soundfile",
+    "pygame",
+    "safetensors",
+    "huggingface-hub",
+    "torch",
+    "customtkinter>=5.2.2",
+    "transformers @ https://github.com/huggingface/transformers/archive/refs/heads/main.zip",
+]
+
+[tool.uv]
+package = false

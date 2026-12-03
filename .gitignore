@@ -1,0 +1,39 @@
+# Virtual environments (each engine manages its own .venv via uv)
+.venv/
+venv/
+*/.venv/
+*/venv/
+
+# Python bytecode and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Setup backups & legacy archives
+_setup_tools/_fix_backups/
+_fix_backups/
+_legacy_archive/
+
+# Large model weights, caches & generated audio files
+*.onnx
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.wav
+*.mp3
+*.ogg
+*.flac
+models/
+*/models/
+outputs/
+*/outputs/
+
+# Local runtime state & IDE files
+.vscode/
+.idea/
+*.log
+*_settings.json
+*_session.json
