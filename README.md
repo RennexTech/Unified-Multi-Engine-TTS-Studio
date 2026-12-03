@@ -2,8 +2,6 @@
 
 A unified, isolated `uv` workspace housing **10 local Text-to-Speech engines**, each running in its own dedicated `.venv` with dual UI support (**Classic `ttk`** and **Modern `CustomTkinter`**).
 
-Working on version 2 to fix some issues I noticed after publishing this one. It might take a while before I push the updates.
-
 ## Workspace Structure
 
 ```text
