@@ -24,6 +24,16 @@ Text.To.Speech.UV/
 └── _setup_tools/            # Archived setup/repair scripts & backups (see _setup_tools/README.md)
 ```
 
+<img width="890" height="632" alt="image" src="https://github.com/user-attachments/assets/5a7f7bab-b397-4c7c-a8c6-7fd6f46a0b2a" />
+
+The tkinter version:
+
+<img width="1680" height="1002" alt="image" src="https://github.com/user-attachments/assets/6f344a42-f822-4bbd-9eb5-73d1748878b0" />
+
+The CustomTkinter version within the same python launcher py file.
+
+<img width="1680" height="1002" alt="image" src="https://github.com/user-attachments/assets/4edbc51c-b4c7-4fc6-bbfc-fb5914450ab0" />
+
 ## Installed TTS Engines
 
 | Engine | Directory | Available Studio Variants | Environment Status |
@@ -48,9 +58,17 @@ $env:PYTHONPATH = "D:\Text.To.Speech.UV"
 .\SopranoTTS\.venv\Scripts\python.exe .\SopranoTTS\soprano_studio.py
 ```
 
+Detects errors and tries to fix them before launching the TTS that was associated with those errrors:
+
+<img width="682" height="492" alt="image" src="https://github.com/user-attachments/assets/cc28c126-76c0-490d-b44c-5119e7352adc" />
+
+Finally, the TTS you want launches:
+
+<img width="1242" height="932" alt="image" src="https://github.com/user-attachments/assets/5b4b89c2-1be9-4751-8f2c-5d29374858df" />
+
 ## Quirks, Gotchas & Edge Cases Encountered
 
-Documented below are the packaging, runtime, and Windows environment issues encountered while uniting these 10 engines into one workspace—helpful if you add new engines or troubleshoot an existing one:
+Documented below are the packaging, runtime, and Windows environment issues encountered while uniting these 10 engines into one workspace, helpful if you add new engines or troubleshoot an existing one:
 
 1. **Local Folder Name vs. Upstream Wheel Collision in `uv` (`KittenTTS`):**
    * *Issue:* Naming `[project] name = "kittentts"` inside `KittenTTS/pyproject.toml` caused `uv` to treat the local folder `D:/Text.To.Speech.UV/KittenTTS` itself as package `kittentts`, colliding with the GitHub `.whl` URL (`kittentts-0.8.1-py3-none-any.whl`).
@@ -79,3 +97,4 @@ Documented below are the packaging, runtime, and Windows environment issues enco
 7. **First-Run Model Downloads & Audio Device Switching:**
    * *Behavior:* On first synthesis, engines such as `KokoroTTS`, `PhononTTS`, `PocketTTS`, `SopranoTTS`, and `SupertonicTTS` download model weights from Hugging Face or GitHub into local cache folders. Ensure an active internet connection on your first test synthesis for each engine.
    * *Audio Device:* Most studios use `pygame.mixer` for audio playback. If you switch Windows audio output devices (such as plugging in headphones) while a studio window is open, restart that studio window so `pygame.mixer` re-initializes on the active output device.
+
